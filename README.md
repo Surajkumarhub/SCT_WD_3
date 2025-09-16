@@ -2,6 +2,56 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## 🎮 Tic Tac Toe Game (React)
+
+## 📌 Introduction
+This is a simple **Tic Tac Toe Game** built using **React.js**.  
+The game allows two players to play alternately (❌ and ⭕), keeps track of turns, and detects the winner automatically.  
+It also provides a **Reset button** to restart the game.  
+
+This project is a part of my Web Development practice and demonstrates my understanding of **React state management, event handling, and CSS styling**.
+
+## 🛠️ Technologies Used
+- **React.js** – Component-based UI and state management  
+- **JavaScript (ES6)** – Game logic (turns, winner check)  
+- **CSS3** – Styling and responsive layout  
+- **HTML5** – Base structure  
+- **Git & GitHub** – Version control and project hosting  
+
+## 🚀 Future Scope
+- Add **single-player mode** with AI (play against the computer).  
+- Implement **scoreboard tracking** for multiple rounds.  
+- Add **animations and sound effects** for a better user experience.  
+- Make the game responsive for **mobile-first design**.  
+- Deploy on **GitHub Pages / Netlify / Vercel** for live play.  
+
+## 🧩 Problem It Solves
+- Provides a **fun interactive game** for users to play directly in the browser.  
+- Demonstrates **React basics** (state, props, conditional rendering).  
+- Can be extended into a **learning project** for anyone new to React or frontend development.  
+
+## 📤 Steps to Push the Project on GitHub
+Follow these steps to upload this project to GitHub:
+
+Initialize Git (if not already done)**
+   ```bash
+   git init
+   Add all files
+
+git add .
+
+Commit your changes
+git commit -m "Initial commit - TicTacToe React project"
+
+Push to GitHub
+If repo is empty:
+
+git branch -M main
+git push -u origin main
+
+If repo already has commits:
+git push origin main --force
+
 ## Available Scripts
 
 In the project directory, you can run:
